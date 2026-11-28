@@ -352,7 +352,7 @@
       secondaryChip: 'וגם: ',
       mixTwo: 'רוב האנשים הם שילוב של כמה סוגים — זה השילוב שלך.',
       mixSingle: 'אצלך התמונה חדה במיוחד — סוג אחד מוביל בבירור.',
-      techniquesHeader: 'מה עובד לסוג שלך',
+      techniquesHeader: 'מה יכול לעזור לסוג שלך',
       secondarySubLabel: function (title) { return 'ובשביל הצד של ' + title + ':'; },
       bridgeHeader: 'ולרגע הקריטי עצמו',
       bridgeBody: function (moment) {
