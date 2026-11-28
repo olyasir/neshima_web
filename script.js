@@ -29,7 +29,7 @@
         function copy() {
           if (navigator.clipboard && navigator.clipboard.writeText) {
             navigator.clipboard.writeText(url).then(
-              function () { say('הקישור הועתק'); },
+              function () { say(EN ? 'Link copied' : 'הקישור הועתק'); },
               function () { say(url); }
             );
           } else {
@@ -123,7 +123,7 @@
       breathAgain: 'Another round, same pace: a slow inhale for 4, a short pause, a long exhale for 6. I’m here with you.',
       other: 'You could step outside for a moment, splash cold water on your face, or get up and walk around. I’m here until you tell me the wave went down.',
       otherAgain: 'One more small thing: a glass of water, slowly, or count five things you can see around you. I’m here.',
-      appNudge: 'If the wave is still strong, you can move to a real conversation. Inside, Hila knows what helped you before and fits the next step to you. Or you can stay here.',
+      appNudge: 'If the wave is still strong, you can move to a real conversation with Hila, and take the next step based on what you tell her. Or you can stay here.',
       openApp: 'Talk to Hila',
       counter: 'Another craving passed ✔ Hila counts these moments: a counter that only goes up, even if there was a slip along the way.'
     };
@@ -151,7 +151,7 @@
       breathAgain: 'עוד סבב, באותו קצב: שאיפה איטית ל־4, עצירה קצרה, נשיפה ארוכה ל־6. אני כאן איתכם.',
       other: 'אפשר לצאת רגע החוצה, לשטוף פנים במים קרים או לקום ולהתהלך בבית. אני כאן עד שתגידו שהגל ירד.',
       otherAgain: 'עוד דבר קטן: כוס מים לאט, או לספור חמישה דברים שרואים סביבכם. אני כאן.',
-      appNudge: 'אם הגל עדיין חזק, אפשר לעבור לשיחה אמיתית. בפנים הילה מכירה את מה שעזר לכם קודם ומתאימה את הצעד הבא. ואפשר גם להישאר כאן.',
+      appNudge: 'אם הגל עדיין חזק, אפשר לעבור לשיחה אמיתית עם הילה, ולבחור את הצעד הבא לפי מה שתספרו לה. ואפשר גם להישאר כאן.',
       openApp: 'לדבר עם הילה',
       counter: 'עוד חשק שעבר ✔ הילה סופרת את הרגעים האלה — מונה שרק עולה, גם אם הייתה נפילה בדרך.'
     };
