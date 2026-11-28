@@ -164,13 +164,13 @@
       secondarySubLabel: function (title) { return 'And for your ' + title.toLowerCase() + ' side:'; },
       bridgeHeader: 'And for the critical moment itself',
       bridgeBody: function (moment) {
-        return 'For your type, the critical moment is ' + moment + '. That’s exactly why we built Hila, Neshima’s coach: a real conversation right at that moment, 24/7, without judgement. The Neshima app is also available in English.';
+        return 'For your type, the critical moment is ' + moment + '. That’s exactly why we built Hila, Neshima’s coach: a conversation about exactly this moment, without judgement. The Neshima app is also available in English.';
       },
       shareNudge: 'Know people who’d recognise themselves in this type? Send them the quiz.',
       cravingLines: {
         morning: 'The morning is your starting point: beat the first cigarette and you change the whole day.',
         after_meals: 'The moments after meals are your opportunity: a new ritual instead of an old one.',
-        evening: 'Evenings are your ground: right when it’s hard, Hila is awake with you.',
+        evening: 'Evenings are your ground, so it’s worth preparing for them in advance.',
         stress_moments: 'Moments of stress are your key: that’s where the habit is strongest, and that’s where it changes.',
         with_friends: 'Get-togethers are your challenge: you can stay in the room without lighting up.'
       },
@@ -178,9 +178,42 @@
         privacy: 'A fair question. Your conversations with Hila are kept for as long as your account exists, and the Neshima team can read them. To reply, the conversation is sent to an AI service. You can delete your conversation history at any time in the app’s “Me” tab.',
         robotic: 'And Hila doesn’t lecture or preach. She talks with you at eye level.',
         wont_work: 'No magic promises: you start small, see what works for you, and go from there.',
-        nothing: 'Then there’s no reason to wait. Hila is here now.'
+        nothing: 'Then you can start with the first stage.'
       },
-      cta: 'Talk to Hila now'
+      cta: 'Talk to Hila now',
+      startCta: 'Start the first stage for free',
+      startNote: 'After that, ₪349.',
+      shareButton: 'Share',
+      shareCopied: 'Link copied'
+    },
+    sales: {
+      oldHead: 'Willpower alone',
+      newHead: 'The Neshima method',
+      rows: [
+        ['Waiting for the craving to pass', 'Knowing what to do when it comes'],
+        ['A day counter that resets after a slip', 'A count of cravings you got through, which only goes up'],
+        ['Every attempt starts from zero', 'Preparing before quit day']
+      ],
+      whyHead: 'Why this way',
+      why: [
+        { text: 'US clinical guidelines recommend that adults who aren’t pregnant combine behavioural support with medication for quitting. Neshima gives you support, and information about nicotine replacement and medications. The treatment itself doesn’t come from Neshima: talk to a doctor or pharmacist about it.',
+          source: 'USPSTF, 2021',
+          href: 'https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/tobacco-use-in-adults-and-pregnant-women-counseling-and-interventions'
+        },
+        { text: 'In a 2025 US study, 454 adults took part, and all of them got nicotine replacement. Those who got an app with support tailored to risky moments stayed off cigarettes more often: 16.4% compared with 10% on another quit-smoking app, in a verified check after six months. The study did not test Neshima.',
+          source: 'JAMA Network Open, 2025',
+          href: 'https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2837640'
+        },
+        { text: 'Neshima is being built with guidance from a certified stop-smoking counsellor.' }
+      ],
+      faqHead: 'Questions that come up',
+      faq: [
+        ['I’ve tried before and it didn’t work', 'An attempt that didn’t hold isn’t the end of the road. You can learn from it when it was hardest, and get ready for that moment.'],
+        ['I’ll wait for a calmer time', 'A busy time follows a calm one too. When you learn to get through a craving in life as it is, that stays with you.'],
+        ['Does it really work?', 'We make no promise, and we have no Neshima success data. The method draws on research and clinical guidelines. They’re linked above.'],
+        ['There are free bots. Why pay?', 'A bot answers questions. Neshima has a programme in stages, exercises for the moment of a craving, and a count of the cravings you got through. You can try the first stage for free.'],
+        ['What’s free and what’s paid?', 'The first stage is free. At the end of it you decide whether to continue for ₪349.']
+      ]
     },
     email: {
       header: 'Want news from Neshima?',
@@ -329,7 +362,7 @@
       cravingLines: {
         morning: 'הבוקר הוא נקודת ההתחלה שלך: לנצח את הסיגריה הראשונה זה לשנות את כל היום.',
         after_meals: 'הרגעים שאחרי האוכל הם ההזדמנות שלך: טקס חדש במקום טקס ישן.',
-        evening: 'הערבים הם המגרש שלך: בדיוק כשקשה, הילה ערה איתך.',
+        evening: 'הערבים הם המגרש שלך, ולכן כדאי להתכונן אליהם מראש.',
         stress_moments: 'רגעי הלחץ הם המפתח שלך: שם ההרגל הכי חזק — ושם גם משתנים.',
         with_friends: 'המפגשים הם האתגר שלך: אפשר להישאר בפנים גם בלי להדליק.'
       },
