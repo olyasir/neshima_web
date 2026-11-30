@@ -10,7 +10,11 @@
   --ivory:      #fffdfa;
   --ink:        #2f2a33;        /* warm deep plum-grey text */
   --ink-soft:   #6a6470;
-  --teal:        #14b8a6;      /* soft accent */
+  --ink-body:      #5a4d47;
+  --on-dark:       #f4ece2;
+  --on-dark-soft:  #d8cdc2;
+  --on-dark-faint: #b7a99d;     /* lowest on-dark shade that keeps AA on --ink */
+  --teal:       #14b8a6;      /* soft accent */
   --teal-deep:   #0f766e;      /* primary accent — AA (≥4.5:1) on cream/ivory and under white text */
   --teal-dark:   #115e59;      /* hover */
   --teal-tint:   #f0fdfa;
@@ -247,12 +251,6 @@ a { color: inherit; text-decoration: none; }
 .demo-end-cta { display: flex; flex-wrap: wrap; gap: 8px; }
 .demo-end-cta .btn { flex: 1 1 auto; }
 
-/* ---------- Trust strip ---------- */
-.strip { background: var(--ink); color: #f4ece2; padding: 30px 0; }
-.strip-inner { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; text-align: center; }
-.strip-item { display: flex; flex-direction: column; gap: 3px; }
-.strip-item strong { font-family: var(--serif); font-size: 1.5rem; color: var(--teal-bright); }
-.strip-item span { font-size: 0.95rem; color: #cabfb4; }
 
 /* ---------- The moment (3 steps) ---------- */
 .moment { background: var(--cream); }
@@ -334,7 +332,7 @@ a { color: inherit; text-decoration: none; }
 
 /* ---------- Share row ---------- */
 .share-row { margin-top: 36px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
-.share-row p { color: #5a4d47; }
+.share-row p { color: var(--ink-body); }
 .share-row .btn { min-height: 48px; min-width: 120px; }
 .share-status { font-size: 0.95rem; font-weight: 600; color: var(--teal-deep); min-height: 1.5em; }
 
@@ -350,7 +348,7 @@ a { color: inherit; text-decoration: none; }
 /* ---------- Closing ---------- */
 .closing { background: var(--grad-warm); }
 .closing h2 { font-size: clamp(2rem, 4.5vw, 3rem); margin-bottom: 16px; }
-.closing .lead { color: #5a4d47; margin-bottom: 30px; }
+.closing .lead { color: var(--ink-body); margin-bottom: 30px; }
 
 /* ---------- Supporter page (support.html) ---------- */
 .support { padding: 48px 0 72px; }
@@ -366,13 +364,13 @@ a { color: inherit; text-decoration: none; }
 .support-about a { color: var(--teal-deep); font-weight: 600; text-decoration: underline 1px rgba(15, 118, 110, .45); text-underline-offset: 5px; padding-block: 12px; }
 
 /* ---------- Footer ---------- */
-.site-footer { background: var(--ink); color: #d8cdc2; padding: 50px 0 36px; }
+.site-footer { background: var(--ink); color: var(--on-dark-soft); padding: 50px 0 36px; }
 .footer-inner { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 12px; }
 .footer-brand { display: flex; align-items: center; gap: 10px; }
 .footer-brand .brand-mark { color: var(--teal-bright); width: 30px; height: 30px; }
-.footer-brand .brand-name { font-family: var(--serif); font-size: 1.4rem; color: #f4ece2; }
-.footer-tag { color: #b7a99d; }
-.footer-fine { font-size: 0.85rem; color: #b7a99d; max-width: 620px; line-height: 1.6; }
+.footer-brand .brand-name { font-family: var(--serif); font-size: 1.4rem; color: var(--on-dark); }
+.footer-tag { color: var(--on-dark-faint); }
+.footer-fine { font-size: 0.85rem; color: var(--on-dark-faint); max-width: 620px; line-height: 1.6; }
 
 /* ---------- Reveal animation ---------- */
 .reveal-armed .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.3,1); }
@@ -411,7 +409,6 @@ a { color: inherit; text-decoration: none; }
   .hero-copy h1 { font-size: clamp(2rem, 8vw, 2.7rem); }
   .hero-sub { margin-inline: auto; }
   .hero-cta { justify-content: center; }
-  .strip-inner { grid-template-columns: repeat(2, 1fr); gap: 24px 12px; }
 }
 
 @media (max-width: 420px) {
@@ -468,7 +465,6 @@ a { color: inherit; text-decoration: none; }
 }
 .quiz-back:hover { color: var(--teal-deep); }
 
-.quiz-body { font-size: 1.1rem; line-height: 1.75; color: #4f4955; margin-bottom: 18px; }
 .quiz-line { font-size: 1.05rem; line-height: 1.7; color: var(--ink); margin-bottom: 10px; }
 
 /* Profile card (PRO-33) — the shareable unit: compact enough to fit one
