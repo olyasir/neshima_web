@@ -143,7 +143,7 @@
           techniques: [
             { name: 'A line ready in advance', text: '«I’m trying to quit, don’t offer me one.» With an answer ready, the moment is much less awkward.' },
             { name: 'Plan the night out', text: 'Know in advance when everyone steps out to smoke, and decide what you’ll do in those minutes instead.' },
-            { name: 'Recruit one person', text: 'One friend or partner who knows and supports you is worth more than double the willpower.' }
+            { name: 'Recruit one person', text: 'A friend or partner who knows and supports you can make it easier.' }
           ]
         },
         reward: {
@@ -335,7 +335,7 @@
           techniques: [
             { name: 'משפט מוכן מראש', text: '«אני בניסיון הפסקה, אל תציעו לי» — כשיש תשובה מוכנה, הרגע הרבה פחות מביך.' },
             { name: 'לתכנן את הבילוי', text: 'לדעת מראש מתי כולם יוצאים לעשן, ולהחליט מה עושים באותן דקות במקום.' },
-            { name: 'לגייס אדם אחד', text: 'חבר או בת זוג שיודעים ותומכים שווים יותר מכוח רצון כפול.' }
+            { name: 'לגייס אדם אחד', text: 'חבר או בת זוג שיודעים ותומכים יכולים להקל.' }
           ]
         },
         reward: {
