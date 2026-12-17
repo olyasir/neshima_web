@@ -182,7 +182,7 @@
       },
       cta: 'Talk to Hila now',
       startCta: 'Start the first stage for free',
-      startNote: 'After that, ₪349.',
+      startNote: 'After that, ₪65 a month. Cancel any time.',
       shareButton: 'Share',
       shareCopied: 'Link copied'
     },
@@ -212,7 +212,7 @@
         ['I’ll wait for a calmer time', 'A busy time follows a calm one too. When you learn to get through a craving in life as it is, that stays with you.'],
         ['Does it really work?', 'We make no promise, and we have no Neshima success data. The method draws on research and clinical guidelines. They’re linked above.'],
         ['There are free bots. Why pay?', 'A bot answers questions. Neshima has a programme in stages, exercises for the moment of a craving, and a count of the cravings you got through. You can try the first stage for free.'],
-        ['What’s free and what’s paid?', 'The first stage is free. At the end of it you decide whether to continue for ₪349.']
+        ['What’s free and what’s paid?', 'The first stage is free. At the end of it you decide whether to continue for ₪65 a month. You can cancel any time.']
       ]
     },
     email: {
@@ -374,7 +374,7 @@
       },
       cta: 'לדבר עם הילה עכשיו',
       startCta: 'להתחיל את השלב הראשון בחינם',
-      startNote: 'ההמשך ב־₪349.',
+      startNote: 'ההמשך ב־₪65 לחודש. אפשר לבטל בכל רגע.',
       shareButton: 'לשתף',
       shareCopied: 'הקישור הועתק'
     },
@@ -404,7 +404,7 @@
         ['אחכה לתקופה רגועה יותר', 'גם אחרי תקופה רגועה מגיעה תקופה עמוסה. כשלומדים לעבור חשק בתוך החיים כמו שהם, זה נשאר איתכם.'],
         ['זה באמת עובד?', 'אין לנו הבטחה, וגם לא נתוני הצלחה של נשימה. השיטה נשענת על מחקר והנחיות קליניות, שמופיעים כאן למעלה עם קישורים.'],
         ['יש בוטים בחינם, למה לשלם?', 'בוט עונה על שאלות. בנשימה יש תוכנית בשלבים, תרגילים לרגע החשק ומונה של חשקים שעברתם. את השלב הראשון אפשר לנסות בחינם.'],
-        ['מה בחינם ומה בתשלום?', 'השלב הראשון בחינם. בסופו מחליטים אם להמשיך ב־₪349.']
+        ['מה בחינם ומה בתשלום?', 'השלב הראשון בחינם. בסופו מחליטים אם להמשיך ב־₪65 לחודש. אפשר לבטל בכל רגע.']
       ]
     },
     email: {
