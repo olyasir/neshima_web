@@ -221,7 +221,9 @@
       placeholder: 'name@example.com',
       invalid: 'That email address doesn’t look right. Could you check it?',
       button: 'Keep me posted',
-      micro: 'We’ll use your email only to update you on what’s new. No spam.',
+      micro: 'We’ll use your email only to update you on what’s new. Details in ',
+      policyLead: 'the ',
+      policy: 'Privacy Policy',
       success: 'Thank you 💛 We’ll keep you posted.',
       error: 'Oops, something went wrong sending it. You can try again.'
     },
@@ -413,7 +415,9 @@
       placeholder: 'name@example.com',
       invalid: 'כתובת המייל לא נראית תקינה. אפשר לבדוק אותה?',
       button: 'לעדכן אותי',
-      micro: 'נשתמש במייל רק כדי לעדכן על חידושים. בלי ספאם.',
+      micro: 'המייל משמש רק לעדכונים על מה שחדש. פרטים ',
+      policyLead: 'ב',
+      policy: 'מדיניות הפרטיות',
       success: 'תודה 💛 נעדכן אותך.',
       error: 'אופס, משהו השתבש בשליחה. אפשר לנסות שוב.'
     },
@@ -747,7 +751,8 @@
       /* Honeypot — mirrors the backend contract; humans never see it. */
       '<input type="text" name="website" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true" />' +
       '<p class="form-status" id="quizEmailStatus" role="status"></p>' +
-      '<p class="quiz-micro">' + QUIZ.email.micro + '</p>' +
+      '<p class="quiz-micro">' + QUIZ.email.micro + '<span class="policy-mention">' + QUIZ.email.policyLead +
+      '<button type="button" class="policy-link js-policy" aria-haspopup="dialog">' + QUIZ.email.policy + '</button>.</span></p>' +
       '</form>' +
       '</div>';
 
