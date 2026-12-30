@@ -4,12 +4,10 @@
 (function () {
   'use strict';
 
-  // CHAT_URL is where visitors go (the אור app); ENDPOINT stays on the hila
-  // backend, which hosts the quiz-response store.
   var CHAT_URL = document.documentElement.lang === 'en'
     ? 'https://app.neshimacare.co.il/?lang=en'
     : 'https://app.neshimacare.co.il';
-  var ENDPOINT = 'https://hila.neshimacare.co.il/api/quiz-response';
+  var ENDPOINT = 'https://app.neshimacare.co.il/api/quiz-response';
   var DOUBLE_TAP_WINDOW_MS = 1000;
 
   /* ---- Shared shell (same behaviour as script.js on index.html) ---- */
@@ -175,7 +173,7 @@
         with_friends: 'Get-togethers are your challenge: you can stay in the room without lighting up.'
       },
       reassuranceLines: {
-        privacy: 'A fair question. Your conversations with Hila are kept for as long as your account exists, and the Neshima team can read them. To reply, the conversation is sent to an AI service. You can delete your conversation history at any time in the app’s “Me” tab.',
+        privacy: 'A fair question. Your conversations with Hila are kept for as long as your account exists, and the Neshima team can read them. To reply, the conversation is sent to an AI service. You can delete your conversation history at any time from the “Me” button at the top of the home screen.',
         robotic: 'And Hila doesn’t lecture or preach. She talks with you at eye level.',
         wont_work: 'No magic promises: you start small, see what works for you, and go from there.',
         nothing: 'Then you can start with the first stage.'
@@ -367,7 +365,7 @@
         with_friends: 'המפגשים הם האתגר שלך: אפשר להישאר בפנים גם בלי להדליק.'
       },
       reassuranceLines: {
-        privacy: 'ומה שחשוב לדעת: השיחות עם הילה נשמרות כל עוד החשבון קיים, וצוות נשימה יכול לקרוא אותן. כדי לענות, השיחה עוברת לשירות בינה מלאכותית. את היסטוריית השיחות אפשר למחוק בכל רגע בלשונית «אני».',
+        privacy: 'ומה שחשוב לדעת: השיחות עם הילה נשמרות כל עוד החשבון קיים, וצוות נשימה יכול לקרוא אותן. כדי לענות, השיחה עוברת לשירות בינה מלאכותית. אפשר למחוק את היסטוריית השיחות בכל רגע, דרך הכפתור «אני» שבראש מסך הבית.',
         robotic: 'והילה לא מרצה ולא מטיפה — היא מדברת איתך בגובה העיניים, בעברית.',
         wont_work: 'בלי הבטחות קסם: מתחילים בקטן, רואים מה עובד לך, ומתקדמים משם.',
         nothing: 'אז אפשר להתחיל כבר בשלב הראשון.'
