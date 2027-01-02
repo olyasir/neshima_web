@@ -520,6 +520,35 @@ a { color: inherit; text-decoration: none; }
 [dir="rtl"] .quiz-email-input::placeholder { text-align: right; }
 .quiz-email-input:focus { border-color: var(--teal); background: var(--ivory); }
 .quiz-micro { font-size: 0.88rem; color: var(--ink-soft); margin-top: 10px; }
+.policy-mention { white-space: nowrap; }
+.policy-link {
+  min-width: 44px; padding: 12px 0; margin-block: -12px; border: 0; background: none;
+  color: var(--teal-deep); font: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer;
+}
+.policy-sheet {
+  width: 100%; max-width: 640px; height: 100vh; height: 100dvh; max-height: none; margin: 0 auto; border: 0;
+  background: var(--cream); color: var(--ink); overflow: hidden;
+}
+.policy-sheet[open] { display: flex; flex-direction: column; }
+.policy-sheet::backdrop { background: var(--cream); }
+.policy-sheet-head {
+  flex: none; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: max(8px, env(safe-area-inset-top)) 20px 8px; border-bottom: 1px solid var(--line);
+}
+.policy-sheet-head h2 { min-width: 0; font-size: 1.25rem; overflow-wrap: anywhere; }
+.policy-sheet-head .policy-link { flex: none; min-height: 44px; margin-block: 0; }
+.policy-sheet-text {
+  flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; font-size: 1rem; overflow-wrap: anywhere;
+  padding: 16px 20px max(32px, env(safe-area-inset-bottom));
+}
+.policy-sheet-text:focus-visible { outline-offset: -3px; }
+.policy-sheet-text h3 { margin: 24px 0 8px; font-size: 1.1rem; }
+.policy-sheet-text p, .policy-sheet-text ul, .policy-sheet-text table { margin-bottom: 12px; }
+.policy-sheet-text ul { padding-inline-start: 20px; }
+.policy-sheet-text table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+.policy-sheet-text th, .policy-sheet-text td {
+  padding: 8px 6px; border-bottom: 1px solid var(--line); text-align: start; vertical-align: top; overflow-wrap: normal;
+}
 .quiz-email-success { font-size: 1.1rem; color: var(--teal-deep); font-weight: 600; padding: 8px 0; }
 .quiz-divider { border: none; border-top: 1px solid var(--line); margin: 28px 0; }
 
