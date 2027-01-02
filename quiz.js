@@ -9,6 +9,7 @@
     : 'https://app.neshimacare.co.il';
   var ENDPOINT = 'https://app.neshimacare.co.il/api/quiz-response';
   var DOUBLE_TAP_WINDOW_MS = 1000;
+  var EMAIL_SEND_LIMIT_MS = 10000;
 
   /* ---- Shared shell (same behaviour as script.js on index.html) ---- */
   document.querySelectorAll('a.js-chat').forEach(function (a) {
@@ -496,11 +497,22 @@
     };
     if (p.secondary) payload.result_secondary = p.secondary;
     if (email) payload.email = email;
+    return email ? postWithinEmailLimit(payload) : post(payload);
+  }
+
+  function post(payload, signal) {
     return fetch(ENDPOINT, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(payload)
+      body: JSON.stringify(payload),
+      signal: signal
     });
+  }
+
+  function postWithinEmailLimit(payload) {
+    var limit = new AbortController();
+    var timer = window.setTimeout(function () { limit.abort(); }, EMAIL_SEND_LIMIT_MS);
+    return post(payload, limit.signal).finally(function () { window.clearTimeout(timer); });
   }
 
   /* ---- Rendering ---- */
@@ -853,11 +865,7 @@
       website: honeypot
     };
     if (p.secondary) payload.result_secondary = p.secondary;
-    return fetch(ENDPOINT, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(payload)
-    });
+    return postWithinEmailLimit(payload);
   }
 
   showFromHistory(null);
